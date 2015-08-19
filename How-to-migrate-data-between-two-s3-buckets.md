@@ -17,6 +17,6 @@ Change 'project-production', 'uploads' and 'assets' to the name of your project 
 
 Change 'project-production', 'uploads' and 'assets' to the name of your project and buckets as you need.
 
-    s3cmd mv s3://project-production s3://devatar-production-old --recursive
-    s3cmd mv s3://project-production-1 s3://devatar-production
+    s3cmd mv s3://project-production s3://project-production-old --recursive
+    s3cmd mv s3://project-production-1 s3://project-production
 
